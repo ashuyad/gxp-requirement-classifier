@@ -1,0 +1,27 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Data files
+data/raw/*
+data/processed/*
+
+# Model artifacts
+artifacts/checkpoints/*
+artifacts/logs/*
+artifacts/gxp_distilbert/*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
