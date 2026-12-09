@@ -9,3 +9,7 @@ The project includes:
 - Model training and evaluation utilities
 - Confidence scores for each assessment question
 - Automatic GxP/Non-GxP classification
+
+## Classification Logic
+
+The classifier answers five assessment questions. If any answer is **Yes**, the requirement is classified as **GxP**. Otherwise, it is classified as **Non-GxP**.
