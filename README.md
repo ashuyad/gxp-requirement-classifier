@@ -13,3 +13,11 @@ The project includes:
 ## Classification Logic
 
 The classifier answers five assessment questions. If any answer is **Yes**, the requirement is classified as **GxP**. Otherwise, it is classified as **Non-GxP**.
+
+| ID | Question |
+|---|---|
+| Q1 | Does the process impact product safety, quality, identity, strength, or purity? |
+| Q2 | Does the process support manufacturing, distribution, or personnel training? |
+| Q3 | Does the process control, record, change, monitor, transmit, or decide on product-related data? |
+| Q4 | Does the process define the materials used for the product? |
+| Q5 | Does the process impact material, batch, component, work-in-progress, or finished-product status? |
