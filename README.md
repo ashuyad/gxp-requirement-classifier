@@ -21,3 +21,7 @@ The classifier answers five assessment questions. If any answer is **Yes**, the 
 | Q3 | Does the process control, record, change, monitor, transmit, or decide on product-related data? |
 | Q4 | Does the process define the materials used for the product? |
 | Q5 | Does the process impact material, batch, component, work-in-progress, or finished-product status? |
+
+- **GxP**: At least one assessment answer is Yes
+- **Non-GxP**: All assessment answers are No
+- **Needs Review**: The requirement is empty or the classification cannot be completed
