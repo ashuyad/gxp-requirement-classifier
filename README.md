@@ -25,3 +25,12 @@ The classifier answers five assessment questions. If any answer is **Yes**, the 
 - **GxP**: At least one assessment answer is Yes
 - **Non-GxP**: All assessment answers are No
 - **Needs Review**: The requirement is empty or the classification cannot be completed
+
+## Features
+
+- Individual requirement assessment
+- Excel bulk processing
+- Five independent Yes/No predictions
+- Confidence scores for every prediction
+- Downloadable classification results from the Gradio interface
+- DistilBERT-based multi-label text classification
