@@ -34,3 +34,18 @@ The classifier answers five assessment questions. If any answer is **Yes**, the 
 - Confidence scores for every prediction
 - Downloadable classification results from the Gradio interface
 - DistilBERT-based multi-label text classification
+
+## Project Structure
+
+```text
+.
+├── app.py                  # Gradio application and prediction interface
+├── requirements.txt        # Python dependencies
+├── src/
+│   ├── assessment.py       # GxP questions and classification rules
+│   ├── data_handler.py     # Dataset loading and preparation
+│   └── model_pipeline.py   # Training, evaluation, and prediction
+├── config.py               # Model and training configuration
+├── .gitignore
+└── README.md
+```
