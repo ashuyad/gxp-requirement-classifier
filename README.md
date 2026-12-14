@@ -49,3 +49,8 @@ The classifier answers five assessment questions. If any answer is **Yes**, the 
 ├── .gitignore
 └── README.md
 ```
+## Requirements
+
+- Python 3.9 or newer
+- PyTorch-compatible environment
+- Internet access when downloading the base model and tokenizer
