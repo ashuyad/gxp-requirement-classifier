@@ -54,3 +54,18 @@ The classifier answers five assessment questions. If any answer is **Yes**, the 
 - Python 3.9 or newer
 - PyTorch-compatible environment
 - Internet access when downloading the base model and tokenizer
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ashuyad/gxp-requirement-classifier.git
+cd gxp-requirement-classifier
+```
+
+Create and activate a virtual environment:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
