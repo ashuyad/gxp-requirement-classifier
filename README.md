@@ -69,3 +69,15 @@ Create and activate a virtual environment:
 ```bash
 python -m venv .venv
 source .venv/bin/activate
+```
+On Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
