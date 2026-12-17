@@ -81,3 +81,13 @@ Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
+
+## Running the Application
+
+Start the Gradio interface:
+
+```bash
+python app.py
+```
+
+A local URL will be printed in the terminal. The application also attempts to create a public Gradio share link.
