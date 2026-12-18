@@ -91,3 +91,12 @@ python app.py
 ```
 
 A local URL will be printed in the terminal. The application also attempts to create a public Gradio share link.
+
+## Using the Interface
+
+### Individual Classification
+
+1. Open the **Individual Classification** tab.
+2. Enter a requirement description.
+3. Select **Classify Requirement**.
+4. Review the predicted answer and confidence score for each question.
