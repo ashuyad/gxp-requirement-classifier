@@ -100,3 +100,10 @@ A local URL will be printed in the terminal. The application also attempts to cr
 2. Enter a requirement description.
 3. Select **Classify Requirement**.
 4. Review the predicted answer and confidence score for each question.
+
+### Excel Bulk Classification
+
+1. Open the **Excel Bulk Classification** tab.
+2. Upload an `.xlsx` or `.xls` file.
+3. Ensure the file contains a `requirement_description` column.
+4. Select **Classify Excel**.
