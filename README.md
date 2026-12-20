@@ -107,3 +107,9 @@ A local URL will be printed in the terminal. The application also attempts to cr
 2. Upload an `.xlsx` or `.xls` file.
 3. Ensure the file contains a `requirement_description` column.
 4. Select **Classify Excel**.
+
+The resulting data includes:
+
+- `q1_answer` through `q5_answer`
+- `q1_score` through `q5_score`
+- `classification`
