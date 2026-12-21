@@ -113,3 +113,12 @@ The resulting data includes:
 - `q1_answer` through `q5_answer`
 - `q1_score` through `q5_score`
 - `classification`
+
+Blank requirement descriptions receive a **Needs Review** classification.
+
+### Example Excel Input
+
+| requirement_description |
+|---|
+| The system records finished-product batch results. |
+| The system generates an internal presentation report. |
