@@ -122,3 +122,14 @@ Blank requirement descriptions receive a **Needs Review** classification.
 |---|
 | The system records finished-product batch results. |
 | The system generates an internal presentation report. |
+
+## Model Training
+
+Training data must be an Excel file containing:
+
+- `requirement description`
+- `Impact Risk`
+- `Support Risk`
+- `Data Risk`
+- `Material Risk`
+- `Status Risk`
