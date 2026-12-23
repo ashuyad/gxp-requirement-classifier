@@ -133,3 +133,5 @@ Training data must be an Excel file containing:
 - `Data Risk`
 - `Material Risk`
 - `Status Risk`
+
+The five risk columns must contain `Yes` or `No`.
