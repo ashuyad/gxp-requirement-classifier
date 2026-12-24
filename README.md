@@ -135,3 +135,11 @@ Training data must be an Excel file containing:
 - `Status Risk`
 
 The five risk columns must contain `Yes` or `No`.
+
+```text
+MODEL_SAVE_DIR/
+├── config.json
+├── model.safetensors
+├── tokenizer.json
+└── tokenizer_config.json
+```
