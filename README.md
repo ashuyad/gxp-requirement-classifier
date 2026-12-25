@@ -143,3 +143,4 @@ MODEL_SAVE_DIR/
 ├── tokenizer.json
 └── tokenizer_config.json
 ```
+Train the model using `run_training`:
