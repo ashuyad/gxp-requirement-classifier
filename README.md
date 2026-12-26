@@ -144,3 +144,6 @@ MODEL_SAVE_DIR/
 └── tokenizer_config.json
 ```
 Train the model using `run_training`:
+
+```python
+from src.model_pipeline import run_training
