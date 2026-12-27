@@ -147,3 +147,5 @@ Train the model using `run_training`:
 
 ```python
 from src.model_pipeline import run_training
+run_training("path/to/training_data.xlsx")
+```
