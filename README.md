@@ -153,3 +153,4 @@ run_training("path/to/training_data.xlsx")
 The training pipeline:
 
 1. Loads and validates the Excel dataset
+2. Converts Yes/No labels into five binary labels
