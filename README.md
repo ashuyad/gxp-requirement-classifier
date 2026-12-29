@@ -149,4 +149,7 @@ Train the model using `run_training`:
 from src.model_pipeline import run_training
 run_training("path/to/training_data.xlsx")
 ```
+
 The training pipeline:
+
+1. Loads and validates the Excel dataset
